@@ -1,9 +1,9 @@
 {
   "name": "MilestoneMonitor",
   "channel": "test",
-  "version": "1.2.9",
-  "date": "2026-11-30",
-  "zip": "MilestoneMonitor-1.2.9.zip",
-  "size": 70861,
-  "sha256": "9EB6182541CFEE8D3E90CC6E7AA3B429719C3BBD5272887C540186CB05BADCE6"
+  "version": "1.2.10",
+  "date": "2026-12-01",
+  "zip": "MilestoneMonitor-1.2.10.zip",
+  "size": 71397,
+  "sha256": "75BB9BAD64AC5893136370593EF67C26A800A4E7D9ED06F7EDA8E8699F0F86ED"
 }

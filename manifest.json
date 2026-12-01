@@ -1,9 +1,9 @@
 {
   "name": "MilestoneMonitor",
   "channel": "stable",
-  "version": "1.2.8",
-  "date": "2026-11-23",
-  "zip": "MilestoneMonitor-1.2.8.zip",
-  "size": 69249,
-  "sha256": "64B8E9DCCE99D6B7F44BCFE0A49632750FA59EE4CAD35D26C3C7C0C746807205"
+  "version": "1.2.9",
+  "date": "2026-12-01",
+  "zip": "MilestoneMonitor-1.2.9.zip",
+  "size": 70861,
+  "sha256": "2B6731FAFE157C2DB4B07DC1FDD22E0129459C812FD35DF6F735CB0CC8033C73"
 }
